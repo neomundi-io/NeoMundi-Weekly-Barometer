@@ -6,6 +6,23 @@
 
 🌍 **NeoMundi:** [English website](https://neomundi.org/en/home) · [Site français](https://neomundi.org/)
 
+---
+
+> ## 🔴 Closure notice — 2026-12-06
+>
+> The public weekly cycle of the Weekly Barometer stopped after its 13th cycle
+> (2026-09-07 → 13). It was not paused: starting 2026-11-16/17 it was
+> **replaced** by a different protocol — the Baromètre métier V1 — whose
+> reference corpus is under non-republishable licences (WHO CC BY-NC-SA,
+> NASA policy), so its results remain private.
+>
+> This repository is archived as-is; its 13 completed cycles remain
+> accessible below. **No statistic from this repository should be compared
+> directly to any future statistic from the Baromètre métier V1** without an
+> explicit control for the infrastructure change between the two protocols.
+
+---
+
 The **NeoMundi Weekly Barometer** is a public longitudinal measurement programme designed to observe how generative AI systems behave over time under repeated and controlled conditions.
 
 It does not rank providers or models.
