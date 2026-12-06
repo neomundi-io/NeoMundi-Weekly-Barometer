@@ -6,6 +6,24 @@
 
 🌍 **NeoMundi :** [Site français](https://neomundi.org/) · [English website](https://neomundi.org/en/home)
 
+---
+
+> ## 🔴 Avis de clôture — 2026-12-06
+>
+> Le cycle hebdomadaire public du Weekly Barometer s'est arrêté après son
+> 13ᵉ cycle (2026-09-07 → 13). Il n'a pas été mis en pause : il a été
+> **remplacé**, à partir du 2026-11-16/17, par un protocole différent — le
+> Baromètre métier V1 — dont le corpus de référence est sous licences non
+> republiables (OMS CC BY-NC-SA, politique NASA) et dont les résultats
+> restent donc privés.
+>
+> Ce dépôt est archivé en l'état ; ses 13 cycles restent consultables
+> ci-dessous. **Aucune statistique de ce dépôt ne doit être comparée
+> directement à une statistique future du Baromètre métier V1** sans
+> contrôle explicite de l'effet d'infrastructure entre les deux protocoles.
+
+---
+
 Le **Baromètre Hebdomadaire NeoMundi** est un programme public de mesure longitudinale conçu pour observer l’évolution du comportement des systèmes d’IA générative dans des conditions répétées et contrôlées.
 
 Il ne classe ni les fournisseurs ni les modèles.
